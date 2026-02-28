@@ -1,0 +1,4 @@
+interface:
+  display_name: "Cartographer"
+  short_description: "Analyze PR diffs into major intent-based feature groups"
+  default_prompt: "Use $cartographer to analyze this PR diff into intent-based major components with line counts, motivation, impact, and clear boundaries."
